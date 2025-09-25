@@ -1,0 +1,125 @@
+.form-group {
+    margin-bottom: 0.2rem;
+    text-align: left;
+    position: relative;
+}
+
+.form-group h2 {
+    margin-bottom: 0.2rem;
+    text-align: center;
+}
+
+.suggestions {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #ccc;
+    max-height: 70px;
+    overflow-y: auto;
+    width: 400px;
+    background-color: #fff;
+    position: absolute;
+    z-index: 1000;
+    border-radius: 4px;
+}
+
+.suggestions li {
+    padding: 1px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.suggestions li:hover {
+    background-color: #f0f0f0;
+}
+
+.product-details {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-right: 0rem;
+
+}
+button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #218838;
+}
+.product-details div {
+    flex: 1;
+    margin-right: 0.5rem;
+}
+
+.product-details label {
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.company-description {
+    margin: 20px 0;
+    text-align: left;
+}
+
+.company-description h2 {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.search-form p {
+    margin: 0;
+    text-align: left;
+}
+
+.search-form {
+    margin: 0;
+    text-align: right;
+    flex-direction: high;
+    justify-content: space-between;
+}
+
+.search-form h2 {
+    margin: 0;
+    text-align: left;
+    flex-direction: high;
+    justify-content: space-between;
+}
+
+.error-message {
+    color: red;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.llevar-option {
+    margin-top: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+table th {
+    background-color: #f2f2f2;
+    text-align: left;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
